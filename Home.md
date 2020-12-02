@@ -54,6 +54,7 @@ Non-electronics:
 * A mini-shelf
 * A water container
 * A plant
+* A curious mind
 
 ## Schematic and Connection Guide
 #### Hand-Drawn Schematic.
