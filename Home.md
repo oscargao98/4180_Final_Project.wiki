@@ -16,6 +16,7 @@ Final assemble of the device.
 * [Project Idea](#project-idea)
 * [Parts List](#parts-list)
 * [Schematic and Connection Guide](#schematic-and-connection-guide)
+* [Device Setup](#device-setup)
 * [Source Code](#source-code)
 * [Future Direction](#future-direction)
 
@@ -44,6 +45,7 @@ Electronics:
 * Speaker: https://www.sparkfun.com/products/11089
 * Transistor: 2N3904, https://www.sparkfun.com/products/521
 * 2 Servos: HS-442, https://www.servocity.com/hs-422-servo
+* Power Supply: HW-131, https://www.cafago.com/en/p-e8575.html
 * Resistors: 330ohm, https://www.sparkfun.com/products/14490
 * Jumper Wires(M/M and M/F): https://www.sparkfun.com/products/124, https://www.sparkfun.com/products/12794
 
@@ -67,6 +69,8 @@ Non-electronics:
 | p20         |  S           |           |           |           |
 | p19         |              | SIG       |           |           |
 | p18         |              |           | SIG       |           |
+
+## Device Setup
 
 ## Source Code
 All source code is included in this repository. Run it by importing the repository into the MBed Cloud Compiler.
