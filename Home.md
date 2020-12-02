@@ -4,12 +4,16 @@
 
 ECE-4180 Final Project, Georgia Institute of Technology
 
-/Users/oscargao/Desktop/4180_Final_Project/green's_new_home.jpg
 ## Project Idea
-We love desk plants: They make our room prettier, and they make us feel good when we look at them. However, sometimes we're simply too busy to spend time taking care of our green friends, because let's face it: If we had more time, we'd get a dog instead. 
+This is a picture of an Epipremnum that we just bought from Ikea.
+![A picture of an epipremnum that we just bought from Ikea.](https://github.com/oscargao98/4180_Final_Project/blob/main/green's_new_home.jpg)
+
+We love our desk plants: They make our room prettier, and they make us feel good when we look at them. However, sometimes we're simply too busy to spend time taking care of our green friends, because let's face it: If we had more time, we'd get a dog instead. Nevertheless, plants are living things so it deserves our love, or, our smart device's love.
+
+Our idea for the ECE-4180(Fall 2020)'s final project is to build a smart desk gardening solution. This is a smart machine that takes care of user’s indoor plant. It is an automated device that it controlled by an Mbed microcontroller. It blocks direct sunlight when the ambient light level is too intense, and provide additional light when there's not enough sunlight. It has a water level sensor attached to a water container. When the water level is low, it alerts the homeowner by sounding an alarm and light up a warning light, urging them to refill. It senses the soil moisture level twice a day: When the moisture level is low, it waters the plant by controlling a pipe attached to the water container. It has an easy-to-use user interface consisted of a LCD screen and six pushbuttons, which displays the environmental values (light level, soil moisture level, and water level) and allows users to set desired light level and moisture level based on the species of their plant.
 
 ## Parts List:
-* MBed LPC1768, https://www.sparkfun.com/products/9564
+* Mbed LPC1768, https://www.sparkfun.com/products/9564
 * LCD Display: uLCD-144G2, https://www.sparkfun.com/products/11377
 * Water Level Sensor: https://www.amazon.com/ARCELI-Sensor-Droplet-Detection-Arduino/dp/B07BP7B9TR
 * Soil Moisture Sensor: SEN-13322, https://www.sparkfun.com/products/13322
@@ -22,6 +26,7 @@ We love desk plants: They make our room prettier, and they make us feel good whe
 * Wires
 * A desk
 * A generic mini-shelf
+* A water container
 * A plant
 
 ## Schematic and Connection Guide
@@ -34,7 +39,6 @@ Source code is also published in the Mbed Cloud community, (link)
 ## Photos
 
 ## Videos
-
 
 
 
