@@ -3,6 +3,7 @@
 **Team Members: Yuyan Oscar Gao and Zechuan Ding**
 
 **Georgia Institute of Technology**
+
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/final_assemble.jpg)
 Final assemble of the device.
 
@@ -43,7 +44,9 @@ All Source Code is included in this repository. Run it by importing into MBed Cl
 Source code is also published in the Mbed Cloud community, (link)
 
 ## Videos Demos and Presentation
+
 Demonstration (5min): YT link
+
 Presentation (5min): YT link
 
 
