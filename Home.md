@@ -1,4 +1,4 @@
-# Smart Desk Gardening Solution-- ECE-4180 Final Project
+# Smart Desk Gardening Solution
 
 **Team Members: Yuyan Oscar Gao and Zechuan Ding**
 
@@ -6,6 +6,8 @@
 
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/final_assemble.jpg)
 Final assemble of the device.
+
+<<notoc>>
 
 ## Project Idea
 This is a picture of an Epipremnum(a.k.a, Devil's Ivy) that we bought from Ikea to serve as the model for our project's demonstration.
@@ -38,10 +40,20 @@ Non-electronics:
 
 ## Schematic and Connection Guide
 
-## Source Code
-All Source Code is included in this repository. Run it by importing into MBed Cloud Compiler.
+![](https://github.com/oscargao98/4180_Final_Project/blob/main/sch.jpg)
+Schematic drawn with Fritzing.
 
-Source code is also published in the Mbed Cloud community, (link)
+
+
+
+
+|=Column 1 |=Column 2 |=Column 3 |
+|Some text | in a     | table    |
+
+## Source Code
+All Source Code is included in this repository. Run it by importing into the MBed Cloud Compiler.
+
+Source code is also published in the Mbed cloud community, (link)
 
 ## Videos Demos and Presentation
 
