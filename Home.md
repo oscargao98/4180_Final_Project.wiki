@@ -5,6 +5,7 @@
 **Georgia Institute of Technology**
 
 Presentation (5min): YT link
+https://www.youtube.com/embed/sPffT-fDIgE
 
 Demonstration (5min): YT link
 
@@ -18,7 +19,6 @@ Final assemble of the device.
 * [Source Code](#source-code)
 * [Future Direction](#future-direction)
 
-
 ## Project Idea
 This is a picture of an Epipremnum(a.k.a, Devil's Ivy) that we bought from Ikea to serve as the model for our project's demonstration.
 ![A picture of an epipremnum that we just bought from Ikea.](https://github.com/oscargao98/4180_Final_Project/blob/main/green's_new_home_small.jpg)
@@ -26,6 +26,9 @@ This is a picture of an Epipremnum(a.k.a, Devil's Ivy) that we bought from Ikea 
 We love our desk plants: They make our room prettier, and they make us feel good when we look at them. However, sometimes we're simply too busy to spend time taking care of our green friends, because let's face it: If we had more time, we'd get a dog instead. Nevertheless, plants are living things so it deserves our love, or, our smart device's love.
 
 Our idea for the ECE-4180(Fall 2020)'s final project is to build a smart desk gardening solution. This is a smart machine that takes care of user’s indoor plant. It is an automated device that it controlled by an Mbed microcontroller. It blocks direct sunlight when the ambient light level is too intense, and provide additional light when there's not enough sunlight. It has a water level sensor attached to a water container. When the water level is low, it alerts the homeowner by sounding an alarm and light up a warning light, urging them to refill. It senses the soil moisture level twice a day: When the moisture level is low, it waters the plant by controlling a pipe attached to the water container. It has an easy-to-use user interface consisted of a LCD screen and six pushbuttons, which displays the environmental values (light level, soil moisture level, and water level) and allows users to set desired light level and moisture level based on the species of their plant.
+
+![block diagram](https://github.com/oscargao98/4180_Final_Project/blob/main/block.png)
+A block diagram of our device.
 
 ## Parts List
 
@@ -54,19 +57,16 @@ Non-electronics:
 #### Schematic drawn with Fritzing.
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/sch.jpg)
 
-#### Connection Table
-| Mbed        | uLCD-144G2 | Water Level | SEN-13322 | TEMT-6000 | NeoMatrix |
-|-------------|------------|-------------|-----------|-----------|-----------|
-| 5V = VU     | 5v         |             |           |           | +5V       |
-| 3.3V = VOUT |            | +           | VCC       | VCC       |           |
-| Gnd         | Gnd        | -           | GND       | GND       | GND       |
-| p5          |            |             |           |           | DIN       |
-| TX = p9     | RX         |             |           |           |           |
-| RX = p10    | Tx         |             |           |           |           |
-| p11         | Reset      |             |           |           |           |
-| p20         |            | S           |           |           |           |
-| p19         |            |             | SIG       |           |           |
-| p18         |            |             |           | SIG       |           |
+#### Connection Table for Uncommon Components
+| Mbed        |  Water Level | SEN-13322 | TEMT-6000 | NeoMatrix |
+|-------------|--------------|-----------|-----------|-----------|
+| 5V = VU     |              |           |           | +5V       |
+| 3.3V = VOUT |  +           | VCC       | VCC       |           |
+| Gnd         |  -           | GND       | GND       | GND       |
+| p5          |              |           |           | DIN       |
+| p20         |  S           |           |           |           |
+| p19         |              | SIG       |           |           |
+| p18         |              |           | SIG       |           |
 
 ## Source Code
 All Source Code is included in this repository. Run it by importing the repository into the MBed Cloud Compiler.
