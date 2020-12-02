@@ -56,7 +56,7 @@ Non-electronics:
 * A plant
 
 ## Schematic and Connection Guide
-#### Schematic drawn with Fritzing.
+#### Hand-Drawn Schematic.
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/sch.jpg)
 
 #### Connection Table for Uncommon Components
