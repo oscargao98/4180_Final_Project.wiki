@@ -1,8 +1,8 @@
-# Smart Desk Gardening Solution
+# Smart Desk Gardening Solution-- ECE-4180 Final Project
 
 **Team Members: Yuyan Oscar Gao and Zechuan Ding**
 
-ECE-4180 Final Project, **Georgia Institute of Technology**
+**Georgia Institute of Technology**
 
 ## Project Idea
 This is a picture of an Epipremnum that we just bought from Ikea.
