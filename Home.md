@@ -4,6 +4,10 @@
 
 **Georgia Institute of Technology**
 
+Presentation (5min): YT link
+
+Demonstration (5min): YT link
+
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/final_assemble.jpg)
 Final assemble of the device.
 
@@ -12,7 +16,6 @@ Final assemble of the device.
 * [Parts List](#parts-list)
 * [Schematic and Connection Guide](#schematic-and-connection-guide)
 * [Source Code](#source-code)
-* [Videos Demos and Presentation](#videos-demos-and-presentation)
 
 ## Project Idea
 This is a picture of an Epipremnum(a.k.a, Devil's Ivy) that we bought from Ikea to serve as the model for our project's demonstration.
@@ -50,20 +53,14 @@ Non-electronics:
 Schematic drawn with Fritzing.
 
 | Mbed      | uLCD-144G2 | Water Level | SEN-13322 | TEMT-6000 | NeoMatrix | LED | 
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| ----------- | ----------- | --|-|-|-|-|
+|      |       | |||||
+|   |        ||||||
 
 ## Source Code
 All Source Code is included in this repository. Run it by importing into the MBed Cloud Compiler.
 
 Source code is also published in the Mbed cloud community, (link)
-
-## Videos Demos and Presentation
-
-Demonstration (5min): YT link
-
-Presentation (5min): YT link
 
 
 
