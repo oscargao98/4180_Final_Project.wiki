@@ -4,10 +4,10 @@
 
 **Georgia Institute of Technology**
 
-Presentation (5min): YT link
-https://www.youtube.com/embed/sPffT-fDIgE
+Watch our video presentation and demo:
+Presentation (5min): https://www.youtube.com/embed/sPffT-fDIgE
 
-Demonstration (5min): YT link
+Demonstration (5min): https://youtube.com/embed/w3jLJU7DT5E
 
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/final_assemble.jpg)
 Final assemble of the device.
