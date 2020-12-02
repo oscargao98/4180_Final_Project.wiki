@@ -4,7 +4,9 @@
 
 ECE-4180 Final Project, Georgia Institute of Technology
 
+/Users/oscargao/Desktop/4180_Final_Project/green's_new_home.jpg
 ## Project Idea
+We love desk plants: They make our room prettier, and they make us feel good when we look at them. However, sometimes we're simply too busy to spend time taking care of our green friends, because let's face it: If we had more time, we'd get a dog instead. 
 
 ## Parts List:
 * MBed LPC1768, https://www.sparkfun.com/products/9564
@@ -23,8 +25,14 @@ ECE-4180 Final Project, Georgia Institute of Technology
 * A plant
 
 ## Schematic and Connection Guide
+
 ## Source Code
+All Source Code is included in this repository. Run it by importing into MBed Cloud Compiler.
+
+Source code is also published in the Mbed Cloud community, (link)
+
 ## Photos
+
 ## Videos
 
 
