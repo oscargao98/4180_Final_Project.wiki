@@ -3,12 +3,11 @@
 **Team Members: Yuyan Oscar Gao and Zechuan Ding**
 
 **Georgia Institute of Technology**
-
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/final_assemble.jpg)
 Final assemble of the device.
 
 ## Project Idea
-This is a picture of an Epipremnum(a.k.a, Devil's Ivy) that we just bought from Ikea to serve as the model for our project's demonstration.
+This is a picture of an Epipremnum(a.k.a, Devil's Ivy) that we bought from Ikea to serve as the model for our project's demonstration.
 ![A picture of an epipremnum that we just bought from Ikea.](https://github.com/oscargao98/4180_Final_Project/blob/main/green's_new_home_small.jpg)
 
 We love our desk plants: They make our room prettier, and they make us feel good when we look at them. However, sometimes we're simply too busy to spend time taking care of our green friends, because let's face it: If we had more time, we'd get a dog instead. Nevertheless, plants are living things so it deserves our love, or, our smart device's love.
@@ -43,9 +42,9 @@ All Source Code is included in this repository. Run it by importing into MBed Cl
 
 Source code is also published in the Mbed Cloud community, (link)
 
-## Photos
-
-## Videos
+## Videos Demos and Presentation
+Demonstration (5min): YT link
+Presentation (5min): YT link
 
 
 
