@@ -7,7 +7,15 @@
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/final_assemble.jpg)
 Final assemble of the device.
 
-<<notoc>>
+- [Smart Desk Gardening Solution](#smart-desk-gardening-solution)
+  * [Project Idea](#project-idea)
+  * [Parts List:](#parts-list-)
+  * [Schematic and Connection Guide](#schematic-and-connection-guide)
+  * [Source Code](#source-code)
+  * [Videos Demos and Presentation](#videos-demos-and-presentation)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 ## Project Idea
 This is a picture of an Epipremnum(a.k.a, Devil's Ivy) that we bought from Ikea to serve as the model for our project's demonstration.
