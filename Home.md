@@ -2,7 +2,7 @@
 
 **Team Members: Yuyan Oscar Gao and Zechuan Ding**
 
-ECE-4180 Final Project, Georgia Institute of Technology
+ECE-4180 Final Project, **Georgia Institute of Technology**
 
 ## Project Idea
 This is a picture of an Epipremnum that we just bought from Ikea.
