@@ -4,6 +4,9 @@
 
 **Georgia Institute of Technology**
 
+![](https://github.com/oscargao98/4180_Final_Project/blob/main/final_assemble.jpg)
+Final assemble of the device.
+
 ## Project Idea
 This is a picture of an Epipremnum(a.k.a, Devil's Ivy) that we just bought from Ikea to serve as the model for our project's demonstration.
 ![A picture of an epipremnum that we just bought from Ikea.](https://github.com/oscargao98/4180_Final_Project/blob/main/green's_new_home_small.jpg)
@@ -13,6 +16,8 @@ We love our desk plants: They make our room prettier, and they make us feel good
 Our idea for the ECE-4180(Fall 2020)'s final project is to build a smart desk gardening solution. This is a smart machine that takes care of user’s indoor plant. It is an automated device that it controlled by an Mbed microcontroller. It blocks direct sunlight when the ambient light level is too intense, and provide additional light when there's not enough sunlight. It has a water level sensor attached to a water container. When the water level is low, it alerts the homeowner by sounding an alarm and light up a warning light, urging them to refill. It senses the soil moisture level twice a day: When the moisture level is low, it waters the plant by controlling a pipe attached to the water container. It has an easy-to-use user interface consisted of a LCD screen and six pushbuttons, which displays the environmental values (light level, soil moisture level, and water level) and allows users to set desired light level and moisture level based on the species of their plant.
 
 ## Parts List:
+
+Electronics:
 * Mbed LPC1768, https://www.sparkfun.com/products/9564
 * LCD Display: uLCD-144G2, https://www.sparkfun.com/products/11377
 * Water Level Sensor: https://www.amazon.com/ARCELI-Sensor-Droplet-Detection-Arduino/dp/B07BP7B9TR
@@ -24,8 +29,10 @@ Our idea for the ECE-4180(Fall 2020)'s final project is to build a smart desk ga
 * Speaker: https://www.sparkfun.com/products/11089
 * Resistors: 330ohm, https://www.sparkfun.com/products/14490
 * Jumper Wires(M/M and M/F): https://www.sparkfun.com/products/124, https://www.sparkfun.com/products/12794
+
+Non-electronics:
 * A desk
-* A generic mini-shelf
+* A mini-shelf
 * A water container
 * A plant
 
