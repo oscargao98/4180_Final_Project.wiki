@@ -1,1 +1,3 @@
-Yuyan Oscar Gao and Zechuan Ding  Georgia Institute of Technology  Last Updated: 12/2/2020
+Yuyan Oscar Gao and Zechuan Ding<br/>
+Georgia Institute of Technology<br/>  
+Last Updated: 12/2/2020
