@@ -4,14 +4,16 @@
 
 **Georgia Institute of Technology**
 
+![](https://github.com/oscargao98/4180_Final_Project/blob/main/final_assemble.jpg)
+Final assemble of the device.
+
+## Table of Content
 * [Project Idea](#project-idea)
 * [Parts List:](#parts-list-)
 * [Schematic and Connection Guide](#schematic-and-connection-guide)
 * [Source Code](#source-code)
 * [Videos Demos and Presentation](#videos-demos-and-presentation)
 
-![](https://github.com/oscargao98/4180_Final_Project/blob/main/final_assemble.jpg)
-Final assemble of the device.
 ## Project Idea
 This is a picture of an Epipremnum(a.k.a, Devil's Ivy) that we bought from Ikea to serve as the model for our project's demonstration.
 ![A picture of an epipremnum that we just bought from Ikea.](https://github.com/oscargao98/4180_Final_Project/blob/main/green's_new_home_small.jpg)
