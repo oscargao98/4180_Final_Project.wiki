@@ -34,6 +34,7 @@ Electronics:
 * Red LED: https://www.sparkfun.com/products/10632
 * 6 Pushbuttons: https://www.sparkfun.com/products/97
 * Speaker: https://www.sparkfun.com/products/11089
+* Transistor: 2N3904, https://www.sparkfun.com/products/521
 * Resistors: 330ohm, https://www.sparkfun.com/products/14490
 * Jumper Wires(M/M and M/F): https://www.sparkfun.com/products/124, https://www.sparkfun.com/products/12794
 
@@ -48,12 +49,10 @@ Non-electronics:
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/sch.jpg)
 Schematic drawn with Fritzing.
 
-
-
-
-
-|=Column 1 |=Column 2 |=Column 3 |
-|Some text | in a     | table    |
+| Mbed      | uLCD-144G2 | Water Level | SEN-13322 | TEMT-6000 | NeoMatrix | LED | 
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
 
 ## Source Code
 All Source Code is included in this repository. Run it by importing into the MBed Cloud Compiler.
