@@ -16,6 +16,8 @@ Final assemble of the device.
 * [Parts List](#parts-list)
 * [Schematic and Connection Guide](#schematic-and-connection-guide)
 * [Source Code](#source-code)
+* [Future Direction](#future-direction)
+
 
 ## Project Idea
 This is a picture of an Epipremnum(a.k.a, Devil's Ivy) that we bought from Ikea to serve as the model for our project's demonstration.
@@ -48,19 +50,31 @@ Non-electronics:
 * A plant
 
 ## Schematic and Connection Guide
-
+#### Schematic drawn with Fritzing.
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/sch.jpg)
-Schematic drawn with Fritzing.
 
-| Mbed      | uLCD-144G2 | Water Level | SEN-13322 | TEMT-6000 | NeoMatrix | LED | 
-| ----------- | ----------- | --|-|-|-|-|
-|      |       | |||||
-|   |        ||||||
+#### Connection Table
+| Mbed        | uLCD-144G2 | Water Level | SEN-13322 | TEMT-6000 | NeoMatrix |
+|-------------|------------|-------------|-----------|-----------|-----------|
+| 5V = VU     | 5v         |             |           |           | +5V       |
+| 3.3V = VOUT |            | +           | VCC       | VCC       |           |
+| Gnd         | Gnd        | -           | GND       | GND       | GND       |
+| p5          |            |             |           |           | DIN       |
+| TX = p9     | RX         |             |           |           |           |
+| RX = p10    | Tx         |             |           |           |           |
+| p11         | Reset      |             |           |           |           |
+| p20         |            | S           |           |           |           |
+| p19         |            |             | SIG       |           |           |
+| p18         |            |             |           | SIG       |           |
 
 ## Source Code
 All Source Code is included in this repository. Run it by importing into the MBed Cloud Compiler.
 
 Source code is also published in the Mbed cloud community, (link)
+
+## Future Direction
+During 2020's Black Friday, after failing to acquire a Sony Playstation 5, Yuyan decided to go on Adafruit.com and ordered a Raspberry Pi 4. We will add IOT functionality to this device, allowing users to monitor and manage their plants through a cloud server. Please check back as we continue our building.
+
 
 
 
