@@ -10,10 +10,10 @@ Additional Details on Documentation: Documentation on the project web page must 
 ## Parts List:
 * MBed LPC1768
 * LCD Display: uLCD-144G2
-* Water Sensor: https://www.amazon.com/ARCELI-Sensor-Droplet-Detection-Arduino/dp/B07BP7B9TR/ref=sr_1_4?dchild=1&keywords=water+level+sensor+arduino&qid=1606932347&sr=8-4
+* Water Level Sensor: https://www.amazon.com/ARCELI-Sensor-Droplet-Detection-Arduino/dp/B07BP7B9TR
 * Soil Moisture Sensor: SEN-13322, https://www.sparkfun.com/products/13322
 * Ambient Light Sensor: TEMT-6000, https://www.sparkfun.com/products/8688
-* 
+* LED Array: Adafruit NeoPixel NeoMatrix 8x8, https://www.adafruit.com/product/1487
 
 
 
