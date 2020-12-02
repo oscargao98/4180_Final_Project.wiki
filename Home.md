@@ -40,6 +40,7 @@ Electronics:
 * 6 Pushbuttons: https://www.sparkfun.com/products/97
 * Speaker: https://www.sparkfun.com/products/11089
 * Transistor: 2N3904, https://www.sparkfun.com/products/521
+* 2 Servos: HS-442, https://www.servocity.com/hs-422-servo
 * Resistors: 330ohm, https://www.sparkfun.com/products/14490
 * Jumper Wires(M/M and M/F): https://www.sparkfun.com/products/124, https://www.sparkfun.com/products/12794
 
@@ -68,7 +69,7 @@ Non-electronics:
 | p18         |            |             |           | SIG       |           |
 
 ## Source Code
-All Source Code is included in this repository. Run it by importing into the MBed Cloud Compiler.
+All Source Code is included in this repository. Run it by importing the repository into the MBed Cloud Compiler.
 
 Source code is also published in the Mbed cloud community, (link)
 
