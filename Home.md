@@ -23,7 +23,7 @@ Our idea for the ECE-4180(Fall 2020)'s final project is to build a smart desk ga
 * 6 Pushbuttons: https://www.sparkfun.com/products/97
 * Speaker: https://www.sparkfun.com/products/11089
 * Resistors: 330ohm, https://www.sparkfun.com/products/14490
-* Wires
+* Jumper Wires(M/M and M/F): https://www.sparkfun.com/products/124, https://www.sparkfun.com/products/12794
 * A desk
 * A generic mini-shelf
 * A water container
