@@ -74,7 +74,7 @@ All Source Code is included in this repository. Run it by importing the reposito
 Source code is also published in the Mbed cloud community, (link)
 
 ## Future Direction
-During 2020's Black Friday, after failing to acquire a Sony Playstation 5, Yuyan decided to go on Adafruit.com and ordered a Raspberry Pi 4. We will add IOT functionality to this device, allowing users to monitor and manage their plants through a cloud server. Please check back as we continue our building.
+During 2020's Black Friday, after failing to acquire a Sony Playstation 5, Yuyan decided to go on Adafruit.com and ordered a Raspberry Pi 4. We will add IOT functionality to this device, allowing users to monitor and manage their plants through a cloud server. Please check back as we continue our build.
 
 
 
