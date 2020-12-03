@@ -7,7 +7,7 @@
 Watch our video presentation and demo:
 Presentation (5min): https://www.youtube.com/embed/sPffT-fDIgE
 
-Demonstration (5min): https://youtube.com/embed/w3jLJU7DT5E
+Demonstration (5min):https://youtu.be/sSNZYDFUwvU
 
 ## Table of Content
 * [Project Idea](#project-idea)
