@@ -5,9 +5,10 @@
 **Georgia Institute of Technology**
 
 Watch our video presentation and demo:
-Presentation (5min): https://www.youtube.com/embed/sPffT-fDIgE
 
-Demonstration (5min):https://youtu.be/sSNZYDFUwvU
+Presentation (5min): https://www.youtube.com/embed/BhbdnVkSK4Q
+
+Demonstration (5min):https://www.youtube.com/embed/sSNZYDFUwvU
 
 ## Table of Content
 * [Project Idea](#project-idea)
