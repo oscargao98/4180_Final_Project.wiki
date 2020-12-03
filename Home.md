@@ -61,16 +61,16 @@ Non-electronics:
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/sch.png)
 
 #### Connection Table for Uncommon Components
-| Mbed        |  Water Level | SEN-13322 | TEMT-6000 | NeoMatrix |HW-131|
-|-------------|--------------|-----------|-----------|-----------|------|
-|             |              |           |           | +5V       | 5V   |
-| 3.3V = VOUT |  +           | VCC       | VCC       |           |      |
-| Gnd         |  -           | GND       | GND       | GND       | GND  |
-| p5          |              |           |           | DIN       |      |
-| p20         |  S           |           |           |           |      |
-| p19         |              | SIG       |           |           |      |
-| p18         |              |           | SIG       |           |      |
-
+| Mbed1       |  Water Level | SEN-13322 | TEMT-6000 | NeoMatrix |HW-131|HS-442 #1| Mbed2 |
+|-------------|--------------|-----------|-----------|-----------|------|---------|-------|
+|             |              |           |           | +5V       | 5V   | red     |       |
+| 3.3V = VOUT |  +           | Vdd       | Vdd       |           |      |         |       |
+| Gnd         |  -           | GND       | GND       | GND       | GND  | brown   |       |
+| p5          |              |           |           | DIN       |      |         |       |
+| p20         |  S           |           |           |           |      |         |       |
+| p19         |              | SIG       |           |           |      |         |       |
+| p18         |              |           | SIG       |           |      |         |       |
+|             |              |           |           |           |      | yellow  |  p23  |
 ## Device Setup
 
 (Note: Use of external 5v power is REQUIRED if you don't wish to burn your parts. Connect everything to a common ground.)
