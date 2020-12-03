@@ -57,7 +57,18 @@ Non-electronics:
 * A curious mind
 
 ## Schematic and Connection Guide
-#### Hand-Drawn Schematic.
+
+#### Device Setup
+Here's a few pictures of our fully assembled device.
+![](https://github.com/oscargao98/4180_Final_Project/blob/main/ds1.png)
+![](https://github.com/oscargao98/4180_Final_Project/blob/main/ds2.png)
+![](https://github.com/oscargao98/4180_Final_Project/blob/main/ds3.png)
+Two mbed LPC 1768 microcontrollers are used to control all the devices. Servo 1 controls the pipe that allows water to flow through and water the flower.
+Servo 2 is attached to a cardboard, which functions as a shade.
+A water level sensor is taped onto the inner wall of a water container using waterproof tape..
+An ambient light sensor is placed facing the window to sense the sunlight level.
+A breadboard, consisting of an uLCD screen, six push buttons, and a speaker, is sticked onto the side of the self. 
+#### Schematic
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/sch.png)
 
 #### Connection Table for Uncommon Components
@@ -71,8 +82,6 @@ Non-electronics:
 | p19         |              | SIG       |           |           |      |         |       |
 | p18         |              |           | SIG       |           |      |         |       |
 |             |              |           |           |           |      | yellow  |  p23  |
-## Device Setup
-
 (Note: Use of external 5v power is REQUIRED if you don't wish to burn your parts. Connect everything to a common ground.)
 
 ## Source Code
