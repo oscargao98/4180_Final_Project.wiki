@@ -25,7 +25,7 @@ We love our desk plants: They make our room prettier, and they make us feel good
 
 Our idea for the ECE-4180(Fall 2020)'s final project is to build a smart desk gardening solution. This is a smart machine that takes care of user’s indoor plant. It is an automated device that it controlled by two Mbed microcontrollers: one controls two motors and the other one controls other functions. It blocks direct sunlight when the ambient light level is too intense, and provide additional light when there's not enough sunlight. It has a water level sensor attached to a water container. When the water level is low, it alerts the homeowner by sounding an alarm and light up a warning light, urging them to refill. It senses the soil moisture level twice a day: When the moisture level is low, it waters the plant by controlling a pipe attached to the water container. It has an easy-to-use user interface consisted of a LCD screen and six pushbuttons, which displays the environmental values (light level, soil moisture level, and water level) and allows users to set desired light level and moisture level based on the species of their plant.
 
-![block diagram](https://github.com/oscargao98/4180_Final_Project/blob/main/block.png)
+![block diagram](https://github.com/oscargao98/4180_Final_Project/blob/main/block_new.png)
 Block diagram of our device.
 
 ## Parts List
@@ -62,7 +62,7 @@ Here's a few pictures of our fully assembled device.
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/ds3.png)
 Two mbed LPC 1768 microcontrollers are used to control all the components. Servo 1 controls the pipe that allows water to flow through and water the flower.Servo 2 is attached to a cardboard, which functions as a shade. A water level sensor is taped onto the inner wall of a water container using waterproof tape. An ambient light sensor is placed facing the window to sense the sunlight level. A breadboard, consisting of an uLCD screen, six push buttons, and a speaker, is sticked onto the side of the self. 
 #### Schematic
-![](https://github.com/oscargao98/4180_Final_Project/blob/main/sch.png)
+![](https://github.com/oscargao98/4180_Final_Project/blob/main/sch_new.png)
 
 #### Connection Table for Uncommon Components
 | Mbed1       |  Water Level | SEN-13322 | TEMT-6000 | NeoMatrix |HW-131|HS-442 #1| Mbed2 |
