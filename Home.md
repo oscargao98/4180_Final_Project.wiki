@@ -58,7 +58,7 @@ Non-electronics:
 
 ## Schematic and Connection Guide
 #### Hand-Drawn Schematic.
-![](https://github.com/oscargao98/4180_Final_Project/blob/main/sch.jpg)
+![](https://github.com/oscargao98/4180_Final_Project/blob/main/sch.png)
 
 #### Connection Table for Uncommon Components
 | Mbed        |  Water Level | SEN-13322 | TEMT-6000 | NeoMatrix |HW-131|
