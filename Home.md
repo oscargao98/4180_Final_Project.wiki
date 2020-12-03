@@ -26,15 +26,15 @@ This is a picture of an Epipremnum(a.k.a, Devil's Ivy) that we bought from Ikea 
 
 We love our desk plants: They make our room prettier, and they make us feel good when we look at them. However, sometimes we're simply too busy to spend time taking care of our green friends, because let's face it: If we had more time, we'd get a dog instead. Nevertheless, plants are living things so it deserves our love, or, our smart device's love.
 
-Our idea for the ECE-4180(Fall 2020)'s final project is to build a smart desk gardening solution. This is a smart machine that takes care of user’s indoor plant. It is an automated device that it controlled by an Mbed microcontroller. It blocks direct sunlight when the ambient light level is too intense, and provide additional light when there's not enough sunlight. It has a water level sensor attached to a water container. When the water level is low, it alerts the homeowner by sounding an alarm and light up a warning light, urging them to refill. It senses the soil moisture level twice a day: When the moisture level is low, it waters the plant by controlling a pipe attached to the water container. It has an easy-to-use user interface consisted of a LCD screen and six pushbuttons, which displays the environmental values (light level, soil moisture level, and water level) and allows users to set desired light level and moisture level based on the species of their plant.
+Our idea for the ECE-4180(Fall 2020)'s final project is to build a smart desk gardening solution. This is a smart machine that takes care of user’s indoor plant. It is an automated device that it controlled by two Mbed microcontrollers: one controls two motors and the other one controls other functions. It blocks direct sunlight when the ambient light level is too intense, and provide additional light when there's not enough sunlight. It has a water level sensor attached to a water container. When the water level is low, it alerts the homeowner by sounding an alarm and light up a warning light, urging them to refill. It senses the soil moisture level twice a day: When the moisture level is low, it waters the plant by controlling a pipe attached to the water container. It has an easy-to-use user interface consisted of a LCD screen and six pushbuttons, which displays the environmental values (light level, soil moisture level, and water level) and allows users to set desired light level and moisture level based on the species of their plant.
 
-![block diagram](https://github.com/oscargao98/4180_Final_Project/blob/main/block.png)
+![block diagram](https://github.com/oscargao98/4180_Final_Project/blob/main/block_new.png)
 A block diagram of our device.
 
 ## Parts List
 
 Electronics:
-* Mbed LPC1768, https://www.sparkfun.com/products/9564
+* 2 Mbed LPC1768, https://www.sparkfun.com/products/9564
 * LCD Display: uLCD-144G2, https://www.sparkfun.com/products/11377
 * Water Level Sensor: https://www.amazon.com/ARCELI-Sensor-Droplet-Detection-Arduino/dp/B07BP7B9TR
 * Soil Moisture Sensor: SEN-13322, https://www.sparkfun.com/products/13322
@@ -75,15 +75,10 @@ Non-electronics:
 
 ## Source Code
 All source code is included in this repository. Run it by importing the repository into the MBed Cloud Compiler.
-
-Source code is also published in the Mbed cloud community, (link)
+(Note: Make sure to import the code for MBed1 and Mbed2 separately.)
 
 ## Future Direction
-During 2020's Black Friday, after failing to acquire a Sony Playstation 5, Yuyan decided to go on Adafruit.com and ordered a Raspberry Pi 4 and a wifi chip (ESP8266). We will add IOT functionality to this device, allowing users to monitor and manage their plants through a cloud server. Please check back as we continue our build.
-
-
-
-
+During 2020's Black Friday, after failing to acquire a Sony Playstation 5, Yuyan decided to go on Adafruit.com and ordered a Raspberry Pi 4 and a wifi chip (ESP8266). We will add IOT functionality to this device, allowing users to monitor and manage their plants through a cloud server. We will likely replace Mbed1 with the Raspberry Pi, which can send users email notifications when the water level is low. Please check back as we continue our build.
 
 
 
