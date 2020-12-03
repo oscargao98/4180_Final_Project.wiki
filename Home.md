@@ -82,6 +82,7 @@ A breadboard, consisting of an uLCD screen, six push buttons, and a speaker, is 
 | p19         |              | SIG       |           |           |      |         |       |
 | p18         |              |           | SIG       |           |      |         |       |
 |             |              |           |           |           |      | yellow  |  p23  |
+
 (Note: Use of external 5v power is REQUIRED if you don't wish to burn your parts. Connect everything to a common ground.)
 
 ## Source Code
