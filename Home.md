@@ -1,4 +1,4 @@
-# Smart Desk Gardening Solution
+# Smart Desk Gardening Device
 
 **Team Members: Yuyan Oscar Gao and Zechuan Ding**
 
@@ -8,9 +8,6 @@ Watch our video presentation and demo:
 Presentation (5min): https://www.youtube.com/embed/sPffT-fDIgE
 
 Demonstration (5min): https://youtube.com/embed/w3jLJU7DT5E
-
-![](https://github.com/oscargao98/4180_Final_Project/blob/main/final_assemble.jpg)
-Final assemble of the device.
 
 ## Table of Content
 * [Project Idea](#project-idea)
@@ -63,11 +60,7 @@ Here's a few pictures of our fully assembled device.
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/ds1.png)
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/ds2.png)
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/ds3.png)
-Two mbed LPC 1768 microcontrollers are used to control all the devices. Servo 1 controls the pipe that allows water to flow through and water the flower.
-Servo 2 is attached to a cardboard, which functions as a shade.
-A water level sensor is taped onto the inner wall of a water container using waterproof tape..
-An ambient light sensor is placed facing the window to sense the sunlight level.
-A breadboard, consisting of an uLCD screen, six push buttons, and a speaker, is sticked onto the side of the self. 
+Two mbed LPC 1768 microcontrollers are used to control all the components. Servo 1 controls the pipe that allows water to flow through and water the flower.Servo 2 is attached to a cardboard, which functions as a shade. A water level sensor is taped onto the inner wall of a water container using waterproof tape. An ambient light sensor is placed facing the window to sense the sunlight level. A breadboard, consisting of an uLCD screen, six push buttons, and a speaker, is sticked onto the side of the self. 
 #### Schematic
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/sch.png)
 
