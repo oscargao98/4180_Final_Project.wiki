@@ -64,7 +64,7 @@ Non-electronics:
 | Mbed1       |  Water Level | SEN-13322 | TEMT-6000 | NeoMatrix |HW-131|HS-442 #1| Mbed2 |
 |-------------|--------------|-----------|-----------|-----------|------|---------|-------|
 |             |              |           |           | +5V       | 5V   | red     |       |
-| 3.3V = VOUT |  +           | Vdd       | Vdd       |           |      |         |       |
+| 3.3V = Vdd  |  +           | VCC       | VCC       |           |      |         |       |
 | Gnd         |  -           | GND       | GND       | GND       | GND  | brown   |       |
 | p5          |              |           |           | DIN       |      |         |       |
 | p20         |  S           |           |           |           |      |         |       |
