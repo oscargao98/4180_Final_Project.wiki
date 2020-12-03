@@ -65,7 +65,7 @@ Non-electronics:
 |-------------|--------------|-----------|-----------|-----------|------|
 |             |              |           |           | +5V       | 5V   |
 | 3.3V = VOUT |  +           | VCC       | VCC       |           |      |
-| Gnd         |  -           | GND       | GND       | GND       |      |
+| Gnd         |  -           | GND       | GND       | GND       | GND  |
 | p5          |              |           |           | DIN       |      |
 | p20         |  S           |           |           |           |      |
 | p19         |              | SIG       |           |           |      |
@@ -73,7 +73,7 @@ Non-electronics:
 
 ## Device Setup
 
-(Note: Use of external 5v power is REQUIRED if you don't wish to burn your parts.)
+(Note: Use of external 5v power is REQUIRED if you don't wish to burn your parts. Connect everything to a common ground.)
 
 ## Source Code
 All source code is included in this repository. Run it by importing the repository into the MBed Cloud Compiler.
