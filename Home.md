@@ -61,17 +61,19 @@ Non-electronics:
 ![](https://github.com/oscargao98/4180_Final_Project/blob/main/sch.jpg)
 
 #### Connection Table for Uncommon Components
-| Mbed        |  Water Level | SEN-13322 | TEMT-6000 | NeoMatrix |
-|-------------|--------------|-----------|-----------|-----------|
-| 5V = VU     |              |           |           | +5V       |
-| 3.3V = VOUT |  +           | VCC       | VCC       |           |
-| Gnd         |  -           | GND       | GND       | GND       |
-| p5          |              |           |           | DIN       |
-| p20         |  S           |           |           |           |
-| p19         |              | SIG       |           |           |
-| p18         |              |           | SIG       |           |
+| Mbed        |  Water Level | SEN-13322 | TEMT-6000 | NeoMatrix |HW-131|
+|-------------|--------------|-----------|-----------|-----------|------|
+|             |              |           |           | +5V       | 5V   |
+| 3.3V = VOUT |  +           | VCC       | VCC       |           |      |
+| Gnd         |  -           | GND       | GND       | GND       |      |
+| p5          |              |           |           | DIN       |      |
+| p20         |  S           |           |           |           |      |
+| p19         |              | SIG       |           |           |      |
+| p18         |              |           | SIG       |           |      |
 
 ## Device Setup
+
+(Note: Use of external 5v power is REQUIRED if you don't wish to burn your parts.)
 
 ## Source Code
 All source code is included in this repository. Run it by importing the repository into the MBed Cloud Compiler.
